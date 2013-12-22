@@ -5,6 +5,8 @@ Welcome to the ![](https://raw.github.com/wiki/skuep/ChameleonMini/Images/Chamel
 The Chameleon Project has been started by the [*Chair for Embedded Security*](http://www.emsec.rub.de/chair/home/) at the German University in Bochum and has been licensed as open source to let everyone benefit from the work that has been done so far. 
 We are always looking forward to any means of contributing or contacting us.
 
+For a small demonstration of the Chameleon's capabilities, watch the 29C3 talk "Milking the Digital Cash Cow" by Timo Kasper linked below. 
+
 Chameleon-Mini
 ---
 The newest version of the Chameleon is the Chameleon-Mini. It is a small credit-card shaped and feature-packed device cheaply available for everyone.
