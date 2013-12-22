@@ -1,7 +1,5 @@
 Welcome to the ![](https://raw.github.com/wiki/skuep/ChameleonMini/Images/Chameleon-Logo.png) Project
 ===
-By Timo Kasper, Simon Küppers, David Oswald
-## 
 **Chameleon** is a versatile emulator for contactless smartcards. It is meant to be a programmable platform to assess security aspects in RFID environments and can be used in different attack scenarios like replay or relay attacks and even for emulating an existing smartcard, thus behaving as a perfect clone of a given card.
 
 The Chameleon Project has been started by the [*Chair for Embedded Security*](http://www.emsec.rub.de/chair/home/) at the German University in Bochum and has been licensed as open source to let everyone benefit from the work that has been done so far. 
