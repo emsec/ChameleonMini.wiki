@@ -9,6 +9,8 @@ Chameleon-Mini
 ---
 The newest version of the Chameleon is the Chameleon-Mini. It is a small credit-card shaped and feature-packed device cheaply available for everyone.
 
+![](https://raw.github.com/wiki/skuep/ChameleonMini/Images/Board-RevE-3D-Top.png)
+
 The whole project is published under a open-source license. The code repository contains
 * Doc: A doxygen documentation 
 * Drivers: LUFA Drivers for the USB-CDC interface
