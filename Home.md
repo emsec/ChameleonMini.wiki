@@ -23,7 +23,7 @@ Features:
 * Hardware support for ASK and BPSK load modulation using a subcarrier
 * Modular firmware structure allows for easy expandability of other cards and standards
 * Support for quick and reliable firmware update via Atmel DFU bootloader, thus programming hardware is required only once
-* Can be controlled using a fully documented AT-like command set line via CDC
+* Can be controlled using a fully documented AT-like command set via CDC
 * 1MByte of card memory allows for multiple emulation settings to be available on the Chameleon
 * Card contents can be easily uploaded and downloaded by means of the command line and X-MODEM
 * Thus allowing the Chameleon to be interfaced with standard terminal software as well as user written scripts and applications
