@@ -28,7 +28,7 @@ Features:
 
 Related Publications:
 ---
-* [Paper describing the Chameleon](http://www.emsec.rub.de/research/publications/chameleon-versatile-emulator-contactless-smartcard/)
+* [Paper describing the "Chameleon"](http://www.emsec.rub.de/research/publications/chameleon-versatile-emulator-contactless-smartcard/)
 * [Security Analysis Of Pervasive Wireless Devices](https://www.emsec.rub.de/media/attachments/files/2012/11/timo_phd_thesis.pdf)
 * [29c3: Milking the Digital Cash Cow](http://www.youtube.com/watch?v=Y1o2ST03O8I)
 * [An Embedded System for Practical Security Analysis of Contactless Smartcards](https://www.emsec.rub.de/media/crypto/veroeffentlichungen/2011/01/29/embedded_system.pdf)
