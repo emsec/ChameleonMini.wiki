@@ -20,7 +20,7 @@ Features:
 * Supports ISO14443A 
 * Supports Mifare Classic 1K and 4K emulation
 * Hardware support for ASK modulation (Both 10% and 100%) to cover almost any card standard available
-* Hardware support for ASK and BPSK load modulation using one subcarrier
+* Hardware support for ASK and BPSK load modulation using a subcarrier
 * Modular firmware structure allows for easy expandability of other cards and standards
 * Support for quick and reliable firmware update via Atmel DFU bootloader, thus programming hardware is required only once
 * Can be controlled using a fully documented AT-like command set line via CDC
