@@ -1,6 +1,6 @@
 Welcome to the ![](https://raw.github.com/wiki/skuep/ChameleonMini/Images/Chameleon-Logo.png) Project
 ===
-**Chameleon** is a versatile emulator for ISO 14443 contactless smartcards. It is meant to be a programmable platform to assess security aspects in RFID environments and can be used in different attack scenarios like replay or relay attacks and even for emulating an existing smartcard, thus behaving as a perfect clone of a given card.
+**Chameleon** is a versatile emulator for contactless smartcards. It is meant to be a programmable platform to assess security aspects in RFID environments and can be used in different attack scenarios like replay or relay attacks and even for emulating an existing smartcard, thus behaving as a perfect clone of a given card.
 
 The Chameleon Project has been started by the [*Chair for Embedded Security*](http://www.emsec.rub.de/chair/home/) at the German University in Bochum and has been licensed as open source to let everyone benefit from the work that has been done so far. 
 We are always looking forward to any means of contributing or contacting us.
@@ -22,8 +22,8 @@ Features:
 * Modular firmware structure allows for easy expandability of other cards and standards
 * Firmware update via Atmel DFU bootloader
 * Can be controlled using a fully documented AT-like command set line via CDC
-* 1MByte of card memory allows for multiple settings to be uploaded to the card
-* Card contents can be easily uploaded and download by means of the command line and X-MODEM
+* 1MByte of card memory allows for multiple emulation settings to be available on the Chameleon
+* Card contents can be easily uploaded and downloaded by means of the command line and X-MODEM
 * Thus allowing the Chameleon to be interfaced with standard terminal software as well as user written scripts and applications
 
 Related Publications:
