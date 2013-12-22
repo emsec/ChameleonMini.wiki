@@ -13,6 +13,19 @@ The newest version of the Chameleon is the Chameleon-Mini. It is a small credit-
 
 The whole project is published under a open-source license. See the code repository for all the files that are freely available.
 
+Features:
+---
+* Supports ISO14443A 
+* Supports Mifare Classic 1K and 4K emulation
+* Hardware support for ASK modulation (Both 10% and 100%) to cover almost any card standard available
+* Hardware support for ASK and BPSK load modulation using one subcarrier
+* Modular firmware structure allows for easy expandability of other cards and standards
+* Firmware update via Atmel DFU bootloader
+* Can be controlled using a fully documented AT-like command set line via CDC
+* 1MByte of card memory allows for multiple settings to be uploaded to the card
+* Card contents can be easily uploaded and download by means of the command line and X-MODEM
+* Thus allowing the Chameleon to be interfaced with standard terminal software as well as user written scripts and applications
+
 Related Publications:
 ---
 * [Paper describing the Chameleon](http://www.emsec.rub.de/research/publications/chameleon-versatile-emulator-contactless-smartcard/)
