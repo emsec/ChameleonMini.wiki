@@ -11,14 +11,9 @@ The newest version of the Chameleon is the Chameleon-Mini. It is a small credit-
 
 ![](https://raw.github.com/wiki/skuep/ChameleonMini/Images/Board-RevE-3D-Top.png)
 
-The whole project is published under a open-source license. The code repository contains
-* Doc: A doxygen documentation 
-* Drivers: LUFA Drivers for the USB-CDC interface
-* Dumps: Dumps of different smart cards
-* EAGLE: The full EAGLE board and schematics in two alternate versions
-* Firmware: The complete firmware including a modified Atmel DFU bootloader and LUFA
+The whole project is published under a open-source license. See the code repository for all the files that are freely available.
 
-Related Publications
+Related Publications:
 ---
 * [Paper describing the Chameleon](http://www.emsec.rub.de/research/publications/chameleon-versatile-emulator-contactless-smartcard/)
 * [Security Analysis Of Pervasive Wireless Devices](https://www.emsec.rub.de/media/attachments/files/2012/11/timo_phd_thesis.pdf)
