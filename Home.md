@@ -9,7 +9,7 @@ Chameleon-Mini
 ---
 The newest version of the Chameleon is the Chameleon-Mini. It is a small credit-card shaped and feature-packed device cheaply available for everyone.
 
-The whole project is published open-source under a open-source license. The code repository contains
+The whole project is published under a open-source license. The code repository contains
 * Doc: A doxygen documentation 
 * Drivers: LUFA Drivers for the USB-CDC interface
 * Dumps: Dumps of different smart cards
