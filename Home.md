@@ -11,7 +11,7 @@ Also, you should look forward to the 30C3. There will be a talk mentioning the n
 
 Chameleon-Mini
 ---
-The newest version of the Chameleon is the Chameleon-Mini. It is a small credit-card shaped and feature-packed device cheaply available for everyone.
+The newest version of the Chameleon is the Chameleon-Mini. It is a small credit-card shaped and feature-packed device cheaply available to everyone.
 
 ![](https://raw.github.com/wiki/skuep/ChameleonMini/Images/RevE-Test.jpg)
 
