@@ -17,8 +17,8 @@ The whole project is published under a open-source license. See the code reposit
 
 Features:
 ---
-* Supports ISO14443A 
-* Supports Mifare Classic 1K and 4K emulation
+* Firmware support for ISO14443A Codec
+* Firmware support for Mifare Classic 1K and 4K emulation
 * Hardware support for ASK modulation (Both 10% and 100%) to cover almost any card standard available
 * Hardware support for ASK and BPSK load modulation using a subcarrier
 * Modular firmware structure allows for easy expandability of other cards and standards
