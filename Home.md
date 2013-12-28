@@ -25,7 +25,7 @@ Features:
 * Hardware support for ASK and BPSK load modulation using a subcarrier
 * Modular firmware structure allows for easy expandability of other cards and standards
 * Support for quick and reliable firmware update via Atmel DFU bootloader, thus programming hardware is required only once
-* Can be controlled using a fully documented AT-like command set via CDC
+* Can be controlled using a fully documented AT-like command set via CDC using the excellent [LUFA USB stack](http://www.fourwalledcubicle.com/LUFA.php)
 * 1MByte of card memory allows for multiple card emulations to reside on the device simultaneously
 * These settings can be switched even without a USB connection, just by pressing the button
 * Card contents can be easily uploaded and downloaded by means of the command line and X-MODEM
