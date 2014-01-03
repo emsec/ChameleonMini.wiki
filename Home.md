@@ -1,6 +1,6 @@
 Welcome to the ![](https://raw.github.com/wiki/skuep/ChameleonMini/Images/Chameleon-Logo.png) Project
 ===
-*A former [Sourceforge](http://sourceforge.net/p/chameleon14443/home/Home/) project*
+*A former [Sourceforge](http://sourceforge.net/p/chameleon14443/home/Home/) project. We now entirely use GitHub!*
 
 **Chameleon** is a versatile emulator for contactless smartcards. It is meant to be a programmable platform to assess security aspects in RFID environments and can be used in different attack scenarios like replay or relay attacks and even for emulating an existing smartcard, thus behaving as a perfect clone of a given card.
 
