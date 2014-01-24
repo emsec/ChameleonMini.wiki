@@ -15,7 +15,7 @@ Chameleon-Mini
 ---
 The newest version of the Chameleon is the Chameleon-Mini. It is a small credit-card shaped and feature-packed device cheaply available to everyone.
 
-![](https://raw.github.com/wiki/skuep/ChameleonMini/Images/RevE-Test.jpg)
+![](https://raw.github.com/wiki/emsec/ChameleonMini/Images/RevE-Test.jpg)
 
 The whole project is published under a open-source license. See the code repository for all the files that are freely available.
 
