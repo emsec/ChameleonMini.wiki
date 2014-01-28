@@ -2,7 +2,7 @@ Welcome to the ![](https://raw.github.com/wiki/emsec/ChameleonMini/Images/Chamel
 ===
 The latest version of the Chameleon is termed **ChameleonMini**. The cost-efficient device comes in a small credit-card form factor and is packed with various features. 
 
-![](https://raw.github.com/wiki/emsec/ChameleonMini/Images/RevE-Test.jpg)
+![ChameleonMini](https://raw.github.com/wiki/emsec/ChameleonMini/Images/ChameleonMini_small.jpg)
 
 **ChameleonMini** is a versatile emulator for contactless smartcards compliant to ISO 14443, ISO 15693. The freely programmable platform can create perfect clones of various existing commercial smartcards, including cryptographic functions and the Unique Identifier (UID). It be employed to assess security aspects in RFID and NFC environments in different attack scenarios, such as replay or relay attacks, sniffing of RFID communication, or functional tests of RFID equipment. The firmware of **ChameleonMini** can be programmed via USB bootloader. A convenient user interface allows to configure its behavior and update the settings and content of up to eight internally stored contactless cards via USB port. We are currently working on a purely passive operation mode. 
 
@@ -12,7 +12,7 @@ We are always looking forward to any means of contributing or contacting us. If 
 
 We thank Simon Küppers for his skilled, affectionate and very professional development, for the great design of the MiniChameleon, the outstanding documentation and lots of useful gimmicks and improvements.
 
-![ChameleonMini Family](Images/ChameleonMini_family_small.jpg)
+![ChameleonMini Family](https://raw.github.com/wiki/emsec/ChameleonMini/Images/ChameleonMini_family_small.jpg)
 
 Features of the current Revision E:
 ---
@@ -36,6 +36,8 @@ Related Publications:
 * [An Embedded System for Practical Security Analysis of Contactless Smartcards](https://www.emsec.rub.de/media/crypto/veroeffentlichungen/2011/01/29/embedded_system.pdf)
 
 * MiniChameleon in the German Press: [:)](http://www.abendblatt.de/ratgeber/wissen/article2189638/Forscher-entdecken-Mini-Chamaeleon-und-sorgen-sich-bereits.html)
+
+![RevE Test](https://raw.github.com/wiki/emsec/ChameleonMini/Images/RevE-Test.jpg)
 
 Videos:
 ---
