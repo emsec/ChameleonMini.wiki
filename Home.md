@@ -6,11 +6,11 @@ The latest version of the Chameleon is termed **ChameleonMini**. The cost-effici
 
 **ChameleonMini** is a versatile emulator for contactless smartcards compliant to ISO 14443, ISO 15693. The freely programmable platform can create perfect clones of various existing commercial smartcards, including cryptographic functions and the Unique Identifier (UID). It be employed to assess security aspects in RFID and NFC environments in different attack scenarios, such as replay or relay attacks, sniffing of RFID communication, or functional tests of RFID equipment. The firmware of **ChameleonMini** can be programmed via USB bootloader. A convenient user interface allows to configure its behavior and update the settings and content of up to eight internally stored contactless cards via USB port. We are currently working on a purely passive operation mode. 
 
-The Chameleon Project has been started by the [*Chair for Embedded Security*](http://www.emsec.rub.de/chair/home/) at the Ruhr University in Bochum, Germany. The whole project is published under an open-source license to let everyone benefit from the work that has been done so far. See the code repository for all the files that are freely available. All information required to build your own ChameleonMini are available in the code repository. If you prefer a ready assembled and tested version, please contact [KAOS](http://www.kasper-oswald.de).
+The Chameleon Project has been started by the [*Chair for Embedded Security*](http://www.emsec.rub.de/chair/home/) at the Ruhr University in Bochum, Germany. The whole project is published under an open-source license to let everyone benefit from the work that has been done so far. All information required to build your own ChameleonMini are available in the code repository. If you prefer a ready-assembled, pre-programmed and tested device, please contact [KAOS](http://www.kasper-oswald.de).
 
 We are always looking forward to any means of contributing or contacting us. If you find RFID systems wordwide where **ChameleonMini** is useful, please let us know: Feel free to send us pics and videos, we will then summarize all practical use cases here on github.
 
-We thank Simon Küppers for his skilled, affectionate and very professional development, for the great design of the MiniChameleon and lots of useful gimmicks and improvements.
+We thank Simon Küppers for his skilled, affectionate and very professional development, for the great design of the MiniChameleon, the outstanding documentation and lots of useful gimmicks and improvements.
 
 Features of the current Revision E:
 ---
