@@ -4,7 +4,7 @@ The latest version of the Chameleon is termed **ChameleonMini**. The cost-effici
 
 ![ChameleonMini](https://raw.github.com/wiki/emsec/ChameleonMini/Images/ChameleonMini_small.jpg)
 
-**ChameleonMini** is a versatile emulator for contactless smartcards compliant to ISO 14443 and ISO 15693. The freely programmable platform can create perfect clones of various existing commercial smartcards, including cryptographic functions and the Unique Identifier (UID). It can be employed to assess security aspects in RFID and NFC environments in different attack scenarios, such as replay or relay attacks, sniffing of RFID communication, or functional tests of RFID equipment. The firmware of **ChameleonMini** can be programmed via USB bootloader. A convenient user interface allows to configure its behavior and update the settings and content of up to eight internally stored contactless cards via USB port. We are currently working on a purely passive operation mode. 
+**ChameleonMini** is a versatile emulator for contactless smartcards compliant to ISO 14443 and ISO 15693. The freely programmable platform can create perfect clones of various existing commercial smartcards, including cryptographic functions and the Unique Identifier (UID). It can be employed to assess security aspects in RFID and NFC environments in different attack scenarios, such as replay or relay attacks, sniffing of RFID communication, or functional tests of RFID equipment. The firmware of **ChameleonMini** can be programmed via USB bootloader. A convenient user interface allows to configure its behavior and update the settings and content of up to eight internally stored contactless cards via USB port. During normal operation, an integrated button enables user interaction. We are currently working on a purely passive operation mode. 
 
 The Chameleon Project has been started by the [*Chair for Embedded Security*](http://www.emsec.rub.de/chair/home/) at the Ruhr University in Bochum, Germany. The whole project is published under an open-source license to let everyone benefit from the work that has been done so far. All information required to build your own ChameleonMini are available in the code repository. If you prefer a ready-assembled, pre-programmed and tested device, please contact [KAOS](http://www.kasper-oswald.de).
 
@@ -26,7 +26,9 @@ Features of the current Revision E:
 * 1MByte of card memory allows for multiple card emulations to reside on the device simultaneously
 * These settings can be switched even without a USB connection, just by pressing the button
 * Card contents can be easily uploaded and downloaded by means of the command line and X-MODEM
-* Thus allowing the Chameleon to be interfaced with standard terminal software as well as user written scripts and applications
+* Thus allowing the ChameleonMini to be interfaced with standard terminal software as well as user written scripts and applications
+
+Further information can be found in the [doxygen documentation](http://htmlpreview.github.io/?https://github.com/emsec/ChameleonMini/blob/master/Doc/Doxygen/html/index.html).
 
 Related Publications:
 ---
@@ -35,7 +37,7 @@ Related Publications:
 * [29c3: Milking the Digital Cash Cow](http://www.youtube.com/watch?v=Y1o2ST03O8I)
 * [An Embedded System for Practical Security Analysis of Contactless Smartcards](https://www.emsec.rub.de/media/crypto/veroeffentlichungen/2011/01/29/embedded_system.pdf)
 
-* MiniChameleon in the German Press: [:)](http://www.abendblatt.de/ratgeber/wissen/article2189638/Forscher-entdecken-Mini-Chamaeleon-und-sorgen-sich-bereits.html)
+* MiniChameleon in the [German Press](http://www.abendblatt.de/ratgeber/wissen/article2189638/Forscher-entdecken-Mini-Chamaeleon-und-sorgen-sich-bereits.html) :)
 
 First Test of Revision E:
 ---
