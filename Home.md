@@ -37,6 +37,8 @@ Related Publications:
 
 * MiniChameleon in the German Press: [:)](http://www.abendblatt.de/ratgeber/wissen/article2189638/Forscher-entdecken-Mini-Chamaeleon-und-sorgen-sich-bereits.html)
 
+First Test of Revision E:
+---
 ![RevE Test](https://raw.github.com/wiki/emsec/ChameleonMini/Images/RevE-Test.jpg)
 
 Videos:
