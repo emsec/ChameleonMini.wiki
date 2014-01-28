@@ -12,7 +12,7 @@ We are always looking forward to any means of contributing or contacting us. If 
 
 We thank Simon Küppers for his skilled, affectionate and very professional development, for the great design of the MiniChameleon, the outstanding documentation and lots of useful gimmicks and improvements.
 
-![ChameleonMini Family](Images/ChameleonMini_family_small.jpg)
+![ChameleonMini Family](https://raw.github.com/wiki/emsec/ChameleonMini/Images/ChameleonMini_family_small.jpg)
 
 Features of the current Revision E:
 ---
