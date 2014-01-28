@@ -1,25 +1,18 @@
-Welcome to the ![](https://raw.github.com/wiki/skuep/ChameleonMini/Images/Chameleon-Logo.png) Project
+Welcome to the ![](https://raw.github.com/wiki/emsec/ChameleonMini/Images/Chameleon-Logo.png) Project
 ===
-*A former [Sourceforge](http://sourceforge.net/p/chameleon14443/home/Home/) project. We now entirely use GitHub!*
-
-**Chameleon** is a versatile emulator for contactless smartcards. It is meant to be a programmable platform to assess security aspects in RFID environments and can be used in different attack scenarios like replay or relay attacks and even for emulating an existing smartcard, thus behaving as a perfect clone of a given card.
-
-The Chameleon Project has been started by the [*Chair for Embedded Security*](http://www.emsec.rub.de/chair/home/) at the German University in Bochum and has been licensed as open source to let everyone benefit from the work that has been done so far. 
-We are always looking forward to any means of contributing or contacting us.
-
-For a small demonstration of the Chameleon's capabilities, watch the 29C3 talk "Milking the Digital Cash Cow" by Timo Kasper linked below. 
-
-Also, you should look forward to the 30C3. There will be a talk mentioning the new Chameleon-Mini.
-
-Chameleon-Mini
----
-The newest version of the Chameleon is the Chameleon-Mini. It is a small credit-card shaped and feature-packed device cheaply available to everyone.
+The latest version of the Chameleon is termed **ChameleonMini**. The cost-efficient device comes in a small credit-card form factor and is packed with various features. 
 
 ![](https://raw.github.com/wiki/emsec/ChameleonMini/Images/RevE-Test.jpg)
 
-The whole project is published under a open-source license. See the code repository for all the files that are freely available.
+**ChameleonMini** is a versatile emulator for contactless smartcards compliant to ISO 14443, ISO 15693. The freely programmable platform can create perfect clones of various existing commercial smartcards, including cryptographic functions and the Unique Identifier (UID). It be employed to assess security aspects in RFID and NFC environments in different attack scenarios, such as replay or relay attacks, sniffing of RFID communication, or functional tests of RFID equipment. The firmware of **ChameleonMini** can be programmed via USB bootloader. A convenient user interface allows to configure its behavior and update the settings and content of up to eight internally stored contactless cards via USB port. We are currently working on a purely passive operation mode. 
 
-Features:
+The Chameleon Project has been started by the [*Chair for Embedded Security*](http://www.emsec.rub.de/chair/home/) at the Ruhr University in Bochum, Germany. The whole project is published under an open-source license to let everyone benefit from the work that has been done so far. See the code repository for all the files that are freely available. All information required to build your own ChameleonMini are available in the code repository. If you prefer a ready assembled and tested version, please contact [KAOS](www.kasper-oswald.de).
+
+We are always looking forward to any means of contributing or contacting us. If you find RFID systems wordwide where **ChameleonMini** is useful, please let us know: Feel free to send us pics and videos, we will then summarize all practical use cases here on github.
+
+We thank Simon Küppers for his skilled, affectionate and very professional development, for the great design of the MiniChameleon and lots of useful gimmicks and improvements.
+
+Features of the current Revision E:
 ---
 * Firmware support for ISO14443A Codec
 * Firmware support for Mifare Classic 1K and 4K emulation
@@ -39,3 +32,9 @@ Related Publications:
 * [Security Analysis Of Pervasive Wireless Devices](https://www.emsec.rub.de/media/attachments/files/2012/11/timo_phd_thesis.pdf)
 * [29c3: Milking the Digital Cash Cow](http://www.youtube.com/watch?v=Y1o2ST03O8I)
 * [An Embedded System for Practical Security Analysis of Contactless Smartcards](https://www.emsec.rub.de/media/crypto/veroeffentlichungen/2011/01/29/embedded_system.pdf)
+
+* MiniChameleon in the German Press: [:)](http://www.abendblatt.de/ratgeber/wissen/article2189638/Forscher-entdecken-Mini-Chamaeleon-und-sorgen-sich-bereits.html)
+
+Videos:
+---
+tbd.
