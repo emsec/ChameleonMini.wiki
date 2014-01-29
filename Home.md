@@ -30,20 +30,21 @@ Features of the current Revision E:
 
 Further information can be found in the [doxygen documentation](http://htmlpreview.github.io/?https://github.com/emsec/ChameleonMini/blob/master/Doc/Doxygen/html/index.html).
 
-
-* MiniChameleon in the [German Press](http://www.abendblatt.de/ratgeber/wissen/article2189638/Forscher-entdecken-Mini-Chamaeleon-und-sorgen-sich-bereits.html) :)
-
 First Test of Revision E:
 ---
 ![RevE Test](https://raw.github.com/wiki/emsec/ChameleonMini/Images/RevE-Test.jpg)
 
-Related Publications:
+Related Articles:
 ---
-* [Paper describing the "Chameleon"](http://www.emsec.rub.de/research/publications/chameleon-versatile-emulator-contactless-smartcard/)
+* [ChameleonMini on hackaday](http://hackaday.com/2013/12/28/chameleon-emulates-contactless-smart-cards/)
+* [ATMEL Bits & Pieces from the Embedded Design World News, Insights & Tips](http://atmelcorporation.wordpress.com/2013/12/31/emulating-contactless-smart-cards-with-the-atxmega192a3/)
+* [Paper describing the "Chameleon" (previous version](http://www.emsec.rub.de/research/publications/chameleon-versatile-emulator-contactless-smartcard/)
 * [Security Analysis Of Pervasive Wireless Devices](https://www.emsec.rub.de/media/attachments/files/2012/11/timo_phd_thesis.pdf)
 * [29c3: Milking the Digital Cash Cow](http://www.youtube.com/watch?v=Y1o2ST03O8I)
 * [An Embedded System for Practical Security Analysis of Contactless Smartcards](https://www.emsec.rub.de/media/crypto/veroeffentlichungen/2011/01/29/embedded_system.pdf)
 
+
+* MiniChameleon in the [German Press](http://www.abendblatt.de/ratgeber/wissen/article2189638/Forscher-entdecken-Mini-Chamaeleon-und-sorgen-sich-bereits.html) :)
 
 Videos:
 ---
