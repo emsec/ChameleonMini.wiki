@@ -48,4 +48,4 @@ Related Articles:
 
 Videos:
 ---
-tbd.
+[February 2014: Emulate Contactless Payment Cards](https://raw.github.com/wiki/emsec/ChameleonMini/Videos/ChameleonMini_Mensa.wmv)
