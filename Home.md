@@ -14,7 +14,7 @@ We thank Simon Küppers for his skilled, affectionate and very professional deve
 
 ![ChameleonMini Family](https://raw.github.com/wiki/emsec/ChameleonMini/Images/ChameleonMini_family_small.jpg)
 
-Features of the current Revision E:
+Features of the current Revision E
 ---
 * Firmware support for ISO14443A Codec
 * Firmware support for Mifare Classic 1K and 4K emulation
@@ -30,11 +30,11 @@ Features of the current Revision E:
 
 Further information can be found in the [doxygen documentation](http://htmlpreview.github.io/?https://github.com/emsec/ChameleonMini/blob/master/Doc/Doxygen/html/index.html).
 
-First Test of Revision E:
+First Test of Revision E
 ---
 ![RevE Test](https://raw.github.com/wiki/emsec/ChameleonMini/Images/RevE-Test.jpg)
 
-Related Articles:
+Related Articles
 ---
 * [ChameleonMini on hackaday](http://hackaday.com/2013/12/28/chameleon-emulates-contactless-smart-cards/)
 * [ATMEL Bits & Pieces from the Embedded Design World News, Insights & Tips](http://atmelcorporation.wordpress.com/2013/12/31/emulating-contactless-smart-cards-with-the-atxmega192a3/)
@@ -46,6 +46,6 @@ Related Articles:
 
 * MiniChameleon in the [German Press](http://www.abendblatt.de/ratgeber/wissen/article2189638/Forscher-entdecken-Mini-Chamaeleon-und-sorgen-sich-bereits.html) :)
 
-Videos:
+Videos
 ---
 [February 2014: Emulate Contactless Payment Cards](https://raw.github.com/wiki/emsec/ChameleonMini/Videos/ChameleonMini_Mensa.wmv)
