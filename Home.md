@@ -8,7 +8,7 @@ The latest version of the Chameleon is termed **ChameleonMini**. The cost-effici
 
 The Chameleon Project has been started by the [*Chair for Embedded Security*](http://www.emsec.rub.de/chair/home/) at the Ruhr University in Bochum, Germany. The whole project is published under an open-source license to let everyone benefit from the work that has been done so far. All information required to build your own ChameleonMini are available in the code repository. If you prefer a ready-assembled, pre-programmed and tested device, please contact [KAOS](http://www.kasper-oswald.de).
 
-We are always looking forward to any means of contributing or contacting us. If you find RFID systems wordwide where **ChameleonMini** is useful, please let us know: Feel free to send us pics and videos, we will then summarize all practical use cases here on github.
+We are always looking forward to any means of contributing or contacting us. If you find RFID systems worldwide where **ChameleonMini** is useful, please let us know: Feel free to send us pics and videos, we will then summarize all practical use cases here on github.
 
 We thank Simon Küppers for his skilled, affectionate and very professional development, for the great design of the MiniChameleon, the outstanding documentation and lots of useful gimmicks and improvements.
 
