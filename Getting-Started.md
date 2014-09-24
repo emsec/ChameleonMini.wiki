@@ -7,9 +7,9 @@
 1. Untar  
    `tar -xzvf avr8-gnu-toolchain-3.4.4.1229-linux.any.x86.tar.gz`
 
-1. Add necessary paths to PATH environment variable either by executing:  
+1. Add necessary paths to PATH environment variable either by executing
    `export PATH=\$PATH:\$HOME/avr8-gnu-toolchain-linux_x86/bin`  
-   or if you want to make this change persistent after opening a new terminal:  
+   or if you want to make this change persistent between terminal sessions, execute
    `echo "export PATH=\$PATH:\$HOME/avr8-gnu-toolchain-linux_x86/bin" >> ~/.profile`  
    Note that you have to log out and in again for this change to take effect.
 
