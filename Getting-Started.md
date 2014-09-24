@@ -1,0 +1,17 @@
+# On Linux (Ubuntu)
+## Installing the AVR toolchain
+1. Download the most current avr8 gnu toolchain from Atmel
+   cd ~
+   wget http://www.atmel.com/images/avr8-gnu-toolchain-3.4.4.1229-linux.any.x86.tar.gz
+1. tar -xzvf avr8-gnu-toolchain-3.4.4.1229-linux.any.x86.tar.gz
+1. Add necessary paths to PATH environment variable either by executing:
+   export PATH=\$PATH:\$HOME/avr8-gnu-toolchain-linux_x86/bin
+   or if you want to make this change persistent after opening a new terminal:
+   echo "export PATH=\$PATH:\$HOME/avr8-gnu-toolchain-linux_x86/bin" >> ~/.profile
+
+## Checkout and compile
+1. Checkout repository
+   git clone https://github.com/emsec/ChameleonMini.git
+1. Compile the Chameleon-Mini sourcecode
+   cd ChameleonMini/Firmware/Chameleon-Mini
+   make
