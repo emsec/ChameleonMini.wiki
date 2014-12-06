@@ -8,13 +8,13 @@ The latest version of the Chameleon is termed **ChameleonMini**. The cost-effici
 
 The Chameleon Project has been started by the [*Chair for Embedded Security*](http://www.emsec.rub.de/chair/home/) at the Ruhr University in Bochum, Germany. The whole project is published under an open-source license to let everyone benefit from the work that has been done so far. All information required to build your own ChameleonMini are available in the code repository. If you prefer a ready-assembled, pre-programmed and tested device, please contact [KAOS](http://www.kasper-oswald.de).
 
-We are always looking forward to any means of contributing or contacting us. If you find RFID systems wordwide where **ChameleonMini** is useful, please let us know: Feel free to send us pics and videos, we will then summarize all practical use cases here on github.
+We are always looking forward to any means of contributing or contacting us. If you find RFID systems worldwide where **ChameleonMini** is useful, please let us know: Feel free to send us pics and videos, we will then summarize all practical use cases here on github.
 
 We thank Simon Küppers for his skilled, affectionate and very professional development, for the great design of the MiniChameleon, the outstanding documentation and lots of useful gimmicks and improvements.
 
 ![ChameleonMini Family](https://raw.github.com/wiki/emsec/ChameleonMini/Images/ChameleonMini_family_small.jpg)
 
-Features of the current Revision E:
+Features of the current Revision E
 ---
 * Firmware support for ISO14443A Codec
 * Firmware support for Mifare Classic 1K and 4K emulation
@@ -30,15 +30,15 @@ Features of the current Revision E:
 
 Further information can be found in the [doxygen documentation](http://htmlpreview.github.io/?https://github.com/emsec/ChameleonMini/blob/master/Doc/Doxygen/html/index.html).
 
-First Test of Revision E:
+First Test of Revision E
 ---
 ![RevE Test](https://raw.github.com/wiki/emsec/ChameleonMini/Images/RevE-Test.jpg)
 
-Related Articles:
+Related Articles
 ---
 * [ChameleonMini on hackaday](http://hackaday.com/2013/12/28/chameleon-emulates-contactless-smart-cards/)
 * [ATMEL Bits & Pieces from the Embedded Design World News, Insights & Tips](http://atmelcorporation.wordpress.com/2013/12/31/emulating-contactless-smart-cards-with-the-atxmega192a3/)
-* [Paper describing the "Chameleon" (previous version](http://www.emsec.rub.de/research/publications/chameleon-versatile-emulator-contactless-smartcard/)
+* [Paper describing the "Chameleon" (previous version)](http://www.emsec.rub.de/research/publications/chameleon-versatile-emulator-contactless-smartcard/)
 * [Security Analysis Of Pervasive Wireless Devices](https://www.emsec.rub.de/media/attachments/files/2012/11/timo_phd_thesis.pdf)
 * [29c3: Milking the Digital Cash Cow](http://www.youtube.com/watch?v=Y1o2ST03O8I)
 * [An Embedded System for Practical Security Analysis of Contactless Smartcards](https://www.emsec.rub.de/media/crypto/veroeffentlichungen/2011/01/29/embedded_system.pdf)
@@ -46,6 +46,6 @@ Related Articles:
 
 * MiniChameleon in the [German Press](http://www.abendblatt.de/ratgeber/wissen/article2189638/Forscher-entdecken-Mini-Chamaeleon-und-sorgen-sich-bereits.html) :)
 
-Videos:
+Videos
 ---
-tbd.
+[February 2014: Emulate Contactless Payment Cards](http://youtu.be/n6mDucWv88k)
