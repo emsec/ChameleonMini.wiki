@@ -35,6 +35,13 @@ First Test of Revision E
 ---
 ![RevE Test](https://raw.github.com/wiki/emsec/ChameleonMini/Images/RevE-Test.jpg)
 
+Videos
+---
+[September 2015: ChameleonMini in the Moscow Metro](https://www.youtube.com/watch?v=MFSUhXVWZ9I)
+[December 2014: Talk about electronic locks](https://www.youtube.com/watch?v=nKkWq2tSnOk) (ChameleonMini demo towards the end)
+[February 2014: Emulate Contactless Payment Cards](http://youtu.be/n6mDucWv88k)
+
+
 Related Articles
 ---
 * [ChameleonMini on hackaday](http://hackaday.com/2013/12/28/chameleon-emulates-contactless-smart-cards/)
@@ -47,6 +54,3 @@ Related Articles
 
 * MiniChameleon in the [German Press](http://www.abendblatt.de/ratgeber/wissen/article2189638/Forscher-entdecken-Mini-Chamaeleon-und-sorgen-sich-bereits.html) :)
 
-Videos
----
-[February 2014: Emulate Contactless Payment Cards](http://youtu.be/n6mDucWv88k)
