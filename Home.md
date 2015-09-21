@@ -31,9 +31,12 @@ Features of the current Revision E
 
 Further information can be found in the [doxygen documentation](http://htmlpreview.github.io/?https://github.com/emsec/ChameleonMini/blob/master/Doc/Doxygen/html/index.html).
 
-First Test of Revision E
+Videos
 ---
-![RevE Test](https://raw.github.com/wiki/emsec/ChameleonMini/Images/RevE-Test.jpg)
+* [September 2015: ChameleonMini in the Moscow Metro](https://www.youtube.com/watch?v=MFSUhXVWZ9I)
+* [December 2014: Talk about electronic locks](https://www.youtube.com/watch?v=nKkWq2tSnOk) (ChameleonMini demo towards the end)
+* [February 2014: Emulate Contactless Payment Cards](http://youtu.be/n6mDucWv88k)
+
 
 Related Articles
 ---
@@ -44,9 +47,10 @@ Related Articles
 * [29c3: Milking the Digital Cash Cow](http://www.youtube.com/watch?v=Y1o2ST03O8I)
 * [An Embedded System for Practical Security Analysis of Contactless Smartcards](https://www.emsec.rub.de/media/crypto/veroeffentlichungen/2011/01/29/embedded_system.pdf)
 
-
 * MiniChameleon in the [German Press](http://www.abendblatt.de/ratgeber/wissen/article2189638/Forscher-entdecken-Mini-Chamaeleon-und-sorgen-sich-bereits.html) :)
 
-Videos
+First Test of Revision E
 ---
-[February 2014: Emulate Contactless Payment Cards](http://youtu.be/n6mDucWv88k)
+![RevE Test](https://raw.github.com/wiki/emsec/ChameleonMini/Images/RevE-Test.jpg)
+
+
