@@ -5,7 +5,7 @@ Welcome to the ![](https://raw.github.com/wiki/emsec/ChameleonMini/Images/Chamel
 The latest version of the Chameleon is termed **ChameleonMini**. The cost-efficient device comes in a small credit-card form factor and is packed with various features. 
 
 ***Breaking News***
-Finally we made it: We aim to release a revised version of ChameleonMini with improved features, e.g., active RFID reader to clone cards autonomously, in a [Kickstarter Project](www.kasper-oswald.de/kickstarter).
+Finally we made it: We aim to release a revised version of ChameleonMini with improved features, e.g., active RFID reader to clone cards autonomously, in a [Kickstarter Project](http://www.kasper-oswald.de/kickstarter).
 The Project ends Fr, 26. Feb 2016, 17:01 CET, so make sure to spread the word and support the future of ChameleonMini, soon!
 
 [Collection of new (2016) KAOS Videos about the latest ChameleonMini Revision G](http://www.dailymotion.com/ChameleonMini)
