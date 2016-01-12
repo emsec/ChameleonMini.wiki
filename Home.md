@@ -4,6 +4,13 @@ Welcome to the ![](https://raw.github.com/wiki/emsec/ChameleonMini/Images/Chamel
 
 The latest version of the Chameleon is termed **ChameleonMini**. The cost-efficient device comes in a small credit-card form factor and is packed with various features. 
 
+***Breaking News***
+Finally we made it: We aim to release a revised version of ChameleonMini with improved features, e.g., active RFID reader to clone cards autonomously, in a [Kickstarter Project](www.kasper-oswald.de/kickstarter).
+The Project ends Fr, 26. Feb 2016, 17:01 CET, so make sure to spread the word and support the future of ChameleonMini, soon!
+
+[Collection of new (2016) KAOS Videos about the latest ChameleonMini Revision G](http://www.dailymotion.com/ChameleonMini)
+
+
 ![ChameleonMini](https://raw.github.com/wiki/emsec/ChameleonMini/Images/ChameleonMini_small.jpg)
 
 **ChameleonMini** is a versatile emulator for contactless smartcards compliant to ISO 14443 and ISO 15693. The freely programmable platform can create perfect clones of various existing commercial smartcards, including cryptographic functions and the Unique Identifier (UID). It can be employed to assess security aspects in RFID and NFC environments in different attack scenarios, such as replay or relay attacks, sniffing of RFID communication, or functional tests of RFID equipment. The firmware of **ChameleonMini** can be programmed via USB bootloader. A convenient user interface allows to configure its behavior and update the settings and content of up to eight internally stored contactless cards via USB port. During normal operation, an integrated button enables user interaction.
@@ -38,6 +45,7 @@ Videos
 * [September 2015: ChameleonMini in the Moscow Metro](https://www.youtube.com/watch?v=MFSUhXVWZ9I)
 * [December 2014: Talk about electronic locks](https://www.youtube.com/watch?v=nKkWq2tSnOk) (ChameleonMini demo towards the end)
 * [February 2014: Emulate Contactless Payment Cards](http://youtu.be/n6mDucWv88k)
+* [Emulating NFC tags with ChameleonMini](https://youtu.be/JvXSc0XV3ys?t=85)
 * [29c3: Milking the Digital Cash Cow](http://www.youtube.com/watch?v=Y1o2ST03O8I)
 
 
