@@ -20,3 +20,24 @@
 1. Compile the Chameleon-Mini sourcecode  
    `cd ChameleonMini/Firmware/Chameleon-Mini`  
    `make`
+   
+
+## ChameleonMini Firmware Update
+
+Example udev rule to allow members of chamdev group to work with the update bootloader:
+
+```echo 'ATTRS{idVendor}=="03eb", ATTRS{idProduct}=="2fe4", GROUP="chamdev"' > /lib/udev/rules.d/99-dfu-bootloader.rules```
+
+1. Activate update bootloader either with the UPGRADE command or by holding down the button while connecting to USB
+2. Use "lsusb" to confirm "DFU bootloader" is available
+3. Use dfu-programmer or FLIP/BATCH ISP to flash the device
+
+Example for dfu-programmer v0.7.2 and the atxmega32a4u MCU:
+
+```dfu-programmer atxmega32a4u erase```
+```dfu-programmer atxmega32a4u flash --eeprom Chameleon-Mini.eep```
+```dfu-programmer atxmega32a4u flash Chameleon-Mini.hex```
+```dfu-programmer atxmega32a4u reset```
+
+Once the process is complete, give the device a moment to bring up the serial interface and verify the new version has applied
+
