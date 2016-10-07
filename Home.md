@@ -1,6 +1,8 @@
 Welcome to the ![](https://raw.github.com/wiki/emsec/ChameleonMini/Images/Chameleon-Logo.png) Project
 ===
-The Chameleon Project has been started by the [*Chair for Embedded Security*](http://www.emsec.rub.de/chair/home/) at the Ruhr University in Bochum, Germany. More than 1700 backers made it possible for [KAOS](http://www.kasper-oswald.de) to develop the improved Revision G of the ChameleonMini. The whole project is published under an open-source license to let everyone benefit from the work that has been done so far. 
+The Chameleon Project has been started by the [*Chair for Embedded Security*](http://www.emsec.rub.de/chair/home/) at the Ruhr University in Bochum, Germany. More than 1700 backers made it possible for [KAOS](http://www.kasper-oswald.de) to develop the improved Revision G of the ChameleonMini. The whole project is published under an open-source license to let everyone benefit from the work that has been done so far.
+
+For ordering a ChameleonMini directly from its creators, please send an e-mail to chameleon@kasper-oswald.de.
 
 ![ChameleonMini](https://raw.github.com/wiki/emsec/ChameleonMini/Images/RevG-top.JPG)
 
@@ -21,7 +23,7 @@ The new hardware supports Amplitude-Shift Keying (ASK) modulation (10% and 100%)
 
 The ChameleonMini Rev.G hardware comprises a PCB antenna, which can be driven by power transistors on the board to generate a 13.56 MHz RFID field. This will allow the Rev.G to work as a basic active RFID reader. An on-board Li-Ion battery can be recharged via USB.
 
-We are always looking forward to any means of contributing or contacting us. If you find RFID systems worldwide where **ChameleonMini** is useful, please let us know: Feel free to send us pics and videos, we will then summarize all practical use cases here on github.
+We are always looking forward to any means of contributing or contacting us. If you find RFID systems worldwide where **ChameleonMini** is useful, please let us know: Feel free to send us pics and videos, we will then summarize all practical use cases here on github. You can contact us by writing to chameleon@kasper-oswald.de.
 
 ![ChameleonMini](https://raw.github.com/wiki/emsec/ChameleonMini/Images/RevG-workbench.JPG)
 
