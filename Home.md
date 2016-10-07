@@ -1,52 +1,50 @@
 Welcome to the ![](https://raw.github.com/wiki/emsec/ChameleonMini/Images/Chameleon-Logo.png) Project
 ===
-![ChameleonMini](https://raw.github.com/wiki/emsec/ChameleonMini/Images/Chameleonmini_Lizzard.png)
+The Chameleon Project has been started by the [*Chair for Embedded Security*](http://www.emsec.rub.de/chair/home/) at the Ruhr University in Bochum, Germany. More than 1700 backers made it possible for [KAOS](http://www.kasper-oswald.de) to develop the improved Revision G of the ChameleonMini. The whole project is published under an open-source license to let everyone benefit from the work that has been done so far. 
 
-The latest version of the Chameleon is termed **ChameleonMini**. The cost-efficient device comes in a small credit-card form factor and is packed with various features. 
+![ChameleonMini](https://raw.github.com/wiki/emsec/ChameleonMini/Images/RevG-top.JPG)
 
-***Breaking News***
-Finally we made it: We aim to release a revised version of ChameleonMini with improved features, e.g., active RFID reader to clone cards autonomously, in a [Kickstarter Project](http://www.kasper-oswald.de/kickstarter).
-The Project ends Fr, 26. Feb 2016, 17:01 CET, so make sure to spread the word and support the future of ChameleonMini, soon!
+**Introducing the new ChameleonMini Revision G:**
+- Have you ever wondered how contactless card systems, e.g., used for door openers and micro payments, work and whether they provide protection against digital fraud?
+- Did you ever want to check the security level of an NFC / RFID access control system?
+- Do you want to develop your own NFC tag or contactless card, including your own state machine and security algorithms, or even your own physical specification for an RFID system?
 
-[Collection of new (2016) KAOS Videos about the latest ChameleonMini Revision G](http://www.dailymotion.com/ChameleonMini)
+These and many more applications were the reason for the "birth"  of ChameleonMini: a versatile NFC emulator, log tool, and a basic RFID reader.
 
+The credit-card shaped ChameleonMini is a versatile tool for practical NFC and RFID security analysis, compliance and penetration tests, and various end-user applications. The freely programmable platform can create perfect clones of various existing commercial smartcards, including cryptographic functions and the Unique Identifier (UID). It can be employed to assess security aspects in RFID and NFC environments in different attack scenarios, such as replay or relay attacks, state restoration attacks, sniffing of NFC communication, or functional tests of RFID equipment. New firmware for the ChameleonMini can be comfortably uploaded via a USB bootloader. A convenient, human-readable command set allows to configure its behavior and update the settings and content of up to eight internally stored, virtualized contactless cards. During battery-powered stand-alone operation, the integrated buttons and LEDs enable user interaction and feedback.
 
-![ChameleonMini](https://raw.github.com/wiki/emsec/ChameleonMini/Images/ChameleonMini_small.jpg)
+![ChameleonMini](https://raw.github.com/wiki/emsec/ChameleonMini/Images/RevG-boarddetail.JPG)
 
-**ChameleonMini** is a versatile emulator for contactless smartcards compliant to ISO 14443 and ISO 15693. The freely programmable platform can create perfect clones of various existing commercial smartcards, including cryptographic functions and the Unique Identifier (UID). It can be employed to assess security aspects in RFID and NFC environments in different attack scenarios, such as replay or relay attacks, sniffing of RFID communication, or functional tests of RFID equipment. The firmware of **ChameleonMini** can be programmed via USB bootloader. A convenient user interface allows to configure its behavior and update the settings and content of up to eight internally stored contactless cards via USB port. During normal operation, an integrated button enables user interaction.
+**Hardware**
 
-The Chameleon Project has been started by the [*Chair for Embedded Security*](http://www.emsec.rub.de/chair/home/) at the Ruhr University in Bochum, Germany. The whole project is published under an open-source license to let everyone benefit from the work that has been done so far. All information required to build your own ChameleonMini is available in the code repository. If you prefer a ready-assembled, pre-programmed and tested device, please contact [KAOS](http://www.kasper-oswald.de).
+The new hardware supports Amplitude-Shift Keying (ASK) modulation (10% and 100%), can generate ASK or Binary Phase-Shift Keying (BPSK) load modulation with a subcarrier, and can decode the requests of an NFC reader. Thus, the ChameleonMini hardware is capable to emulate various ISO 14443, NFC, and ISO 15693 cards, as well as other types of RFID transponders operating at 13.56 MHz. Cards that the ChameleonMini can emulate in principle include: NXP Mifare Classic, Plus, Ultralight, Ultralight C, ntag, ICODE, DESfire / DESfire EV1, TI Tag-it, HID iCLASS, LEGIC Prime and Advant, Infineon my-d, and many other NFC tags. Note that the inital firmware only supports a subset of these tags.
+
+The ChameleonMini Rev.G hardware comprises a PCB antenna, which can be driven by power transistors on the board to generate a 13.56 MHz RFID field. This will allow the Rev.G to work as a basic active RFID reader. An on-board Li-Ion battery can be recharged via USB.
 
 We are always looking forward to any means of contributing or contacting us. If you find RFID systems worldwide where **ChameleonMini** is useful, please let us know: Feel free to send us pics and videos, we will then summarize all practical use cases here on github.
 
-We thank Simon Küppers for his skilled, affectionate and very professional development, for the great design of the MiniChameleon, the outstanding documentation and lots of useful gimmicks and improvements.
+![ChameleonMini](https://raw.github.com/wiki/emsec/ChameleonMini/Images/RevG-workbench.JPG)
 
-![ChameleonMini Family](https://raw.github.com/wiki/emsec/ChameleonMini/Images/ChameleonMini_family_small.jpg)
-
-Features of the current Revision E
+Features of the current Revision G
 ---
-* Firmware support for ISO14443A Codec
-* Firmware support for Mifare Classic 1K and (limited) 4K emulation (4 and 7-byte UID)
-* Firmware support for Mifare Ultralight
+* Firmware support for ISO14443A Codec (emulation and reader)
+* Firmware support for Mifare Classic 1K and 4K emulation (4 and 7-byte UID)
+* Firmware support for Mifare Ultralight emulation
 * Hardware support for ASK modulation (Both 10% and 100%) to cover almost any card standard available
 * Hardware support for ASK and BPSK load modulation using a subcarrier
 * Modular firmware structure allows for easy expandability of other cards and standards
 * Support for quick and reliable firmware update via Atmel DFU bootloader, thus programming hardware is required only once
 * Can be controlled using a fully documented AT-like command set via CDC using the [LUFA USB stack](http://www.fourwalledcubicle.com/LUFA.php)
 * Up to eight virtualized cards with a size of up to 8 kB per card can be stored in the non-volatile memory of ChameleonMini
-* Most settings can be triggered just by pressing the button
 * Card contents can be easily uploaded and downloaded by means of the command line and X-MODEM
+* UID of ISO14443A cards can be obtained easily in reader mode
+* Identifying the type (Mifare Ultralight, Mifare Classic 1k etc.) of ISO14443A cards is also possible in reader mode
+* Transparent/manual ISO14443A reader: send custom bit strings and obtain the cards answer 
 * Thus allowing the ChameleonMini to be interfaced with standard terminal software as well as user written scripts and applications
-
-Further information can be found in the [doxygen documentation](http://htmlpreview.github.io/?https://github.com/emsec/ChameleonMini/blob/master/Doc/Doxygen/html/index.html).
 
 Videos
 ---
-* [September 2015: ChameleonMini in the Moscow Metro](https://www.youtube.com/watch?v=MFSUhXVWZ9I)
-* [December 2014: Talk about electronic locks](https://www.youtube.com/watch?v=nKkWq2tSnOk) (ChameleonMini demo towards the end)
-* [February 2014: Emulate Contactless Payment Cards](http://youtu.be/n6mDucWv88k)
-* [Emulating NFC tags with ChameleonMini](https://youtu.be/JvXSc0XV3ys?t=85)
-* [29c3: Milking the Digital Cash Cow](http://www.youtube.com/watch?v=Y1o2ST03O8I)
+[Collection of new (2016) KAOS Videos about the latest ChameleonMini Revision G](http://www.dailymotion.com/ChameleonMini)
 
 
 Papers
@@ -65,9 +63,4 @@ Related Links
 * MiniChameleon in the [German Press](http://www.abendblatt.de/ratgeber/wissen/article2189638/Forscher-entdecken-Mini-Chamaeleon-und-sorgen-sich-bereits.html) :)
 
 
-
-First Test of Revision E
----
-![RevE Test](https://raw.github.com/wiki/emsec/ChameleonMini/Images/RevE-Test.jpg)
-
-
+![ChameleonMini](https://raw.github.com/wiki/emsec/ChameleonMini/Images/Chameleonmini_Lizzard.png)
