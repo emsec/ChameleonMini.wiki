@@ -1,8 +1,8 @@
 Welcome to the ![](https://raw.github.com/wiki/emsec/ChameleonMini/Images/Chameleon-Logo.png) Project
 ===
-The Chameleon Project has been started by the [*Chair for Embedded Security*](http://www.emsec.rub.de/chair/home/) at the Ruhr University in Bochum, Germany. More than 1700 backers made it possible for [KAOS](http://www.kasper-oswald.de) to develop the improved Revision G of the ChameleonMini. The whole project is published under an open-source license to let everyone benefit from the work that has been done so far.
+The Chameleon Project has been started by the [*Chair for Embedded Security*](http://www.emsec.rub.de/chair/home/) at the Ruhr University in Bochum, Germany. More than 1700 backers on kickstarter made it possible for [KAOS](http://www.kasper-oswald.de) to develop the improved Revision G of the ChameleonMini. The whole project is published under an open-source license to let everyone benefit from the work that has been done so far.
 
-For ordering a ChameleonMini directly from its creators, please send an e-mail to chameleon@kasper-oswald.de.
+For ordering a ChameleonMini directly from its creators, please use our [webshop](https://shop.kasper.it/).
 
 ![ChameleonMini](https://raw.github.com/wiki/emsec/ChameleonMini/Images/RevG-top.JPG)
 
@@ -51,6 +51,7 @@ External contributions
 Videos
 ---
 [Collection of new (2016) KAOS Videos about the latest ChameleonMini Revision G](http://www.dailymotion.com/ChameleonMini)
+[Talk of Timo on ACM CCS with ChameleonMini RevG, starting after minute 33](https://www.youtube.com/watch?v=GNCFUQfK1yI)
 
 
 Papers
