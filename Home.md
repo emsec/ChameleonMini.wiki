@@ -50,8 +50,8 @@ External contributions
 
 Videos
 ---
-[Collection of new (2016) KAOS Videos about the latest ChameleonMini Revision G](http://www.dailymotion.com/ChameleonMini)
-[Talk of Timo on ACM CCS with ChameleonMini RevG, starting after minute 33](https://www.youtube.com/watch?v=GNCFUQfK1yI)
+* [Collection of new (2016) KAOS Videos about the latest ChameleonMini Revision G](http://www.dailymotion.com/ChameleonMini)
+* [Talk of Timo on ACM CCS with ChameleonMini RevG, starting after minute 33](https://www.youtube.com/watch?v=GNCFUQfK1yI)
 
 
 Papers
