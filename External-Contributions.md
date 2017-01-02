@@ -1,0 +1,4 @@
+We appreciate every contribution made by all the people around the globe, who want to improve the ChameleonMini project. However, not for every proposed add-on it is reasonable to add it directly to the repository, so here is a list of links to all the other awesome add-ons.
+
+* https://github.com/AndreasBujok/MyFareMonitor - thanks to [AndreasBujok](https://github.com/AndreasBujok)!
+* http://bronken.de/chameleonminigui/ - thanks to [bronken](https://github.com/bronken)!
