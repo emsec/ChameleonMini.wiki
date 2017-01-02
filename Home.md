@@ -44,10 +44,6 @@ Features of the current Revision G
 * Transparent/manual ISO14443A reader: send custom bit strings and obtain the cards answer 
 * Thus allowing the ChameleonMini to be interfaced with standard terminal software as well as user written scripts and applications
 
-External contributions
----
-* [Chameleon GUI](http://bronken.de/chameleonminigui) made by an external contributor (https://github.com/bronken)
-
 Videos
 ---
 * [Collection of new (2016) KAOS Videos about the latest ChameleonMini Revision G](http://www.dailymotion.com/ChameleonMini)
