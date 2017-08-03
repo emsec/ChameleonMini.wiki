@@ -1,8 +1,7 @@
 This page shows which codecs / cards are supported by the Chameleon hardware and software.
 
 # Emulation
-
-| Card / Function | used codec | codec support (hardware) | codec support (software) | application layer support | notes
+| Card | used codec | codec support (hardware) | codec support (software) | application layer support | notes
 | - | :-: | :-: | :-: | :-: | -
 | any non 13.56&nbsp;MHz tag | | NO | NO | NO | 
 | Mifare Ultralight | ISO 14443 A 106&nbsp;kbit/s | yes | yes | yes |
@@ -16,8 +15,15 @@ This page shows which codecs / cards are supported by the Chameleon hardware and
 | HID iCLASS | 125 kHz / ISO 15693 / ISO 14443 B | no / yes / yes | no | no |
 | ePass | ISO 14443 A / B | yes (possibly also higher data rates) / yes | only low bit rate / no | no |
 
+# Sniffing
+| codec | codec support (hardware) | codec support (software) | application layer support | notes
+| - | :-: | :-: | :-: | -
+| any non 13.56&nbsp;MHz codec | NO | NO | NO | 
+| ISO 14443 A 106&nbsp;kbit/s | PCD->PICC direction yes, possibly other direction also | currently only PCD->PICC direction | yes |
+| ISO 14443 A higher datarates | possibly | no | basically the same like for lower data rates | 
+
 # Reader
-| Card / Function | used codec | codec support (hardware) | codec support (software) | application layer support | notes
+| Card | used codec | codec support (hardware) | codec support (software) | application layer support | notes
 | - | :-: | :-: | :-: | :-: | -
 | any non 13.56&nbsp;MHz tag | | NO | NO | NO | 
 | Mifare Ultralight | ISO 14443 A 106&nbsp;kbit/s | yes | yes | yes | command `dump_mfu`
