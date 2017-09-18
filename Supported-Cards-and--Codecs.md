@@ -11,9 +11,10 @@ This page shows which codecs / cards are supported by the Chameleon hardware and
 | Mifare DESFire EV2 | ISO 14443 A with higher data rates | low bit rate yes, possibly also higher bit rates | only low bit rate | no | backward compatible
 | Mifare PLUS | ISO 14443 A with higher data rates | low bit rate yes, possibly also higher bit rates | only low bit rate | no |
 | any NTAG | ISO 14443 A 106&nbsp;kbit/s | yes | yes | no |
-| LEGIC prime | LEGIC prime / ISO 14443 A / ISO 15693 | probably / yes / yes | no | no |
-| HID iCLASS | 125 kHz / ISO 15693 / ISO 14443 B | no / yes / yes | no | no |
+| LEGIC prime | LEGIC prime / ISO 14443 A / ISO 15693 | probably / yes / yes | no / yes / [work in progess](https://github.com/emsec/ChameleonMini/pull/136) | no |
+| HID iCLASS | 125 kHz / ISO 15693 / ISO 14443 B | no / yes / yes | no / [work in progess](https://github.com/emsec/ChameleonMini/pull/136) / no | no |
 | ePass | ISO 14443 A / B | yes (possibly also higher data rates) / yes | only low bit rate / no | no |
+| any ISO 15693 | ISO 15693 | yes | [work in progess](https://github.com/emsec/ChameleonMini/pull/136) | no |
 
 # Sniffing
 | codec | codec support (hardware) | codec support (software) | application layer support | notes
