@@ -5,6 +5,7 @@ This page shows which codecs / cards are supported by the Chameleon hardware and
 | - | :-: | :-: | :-: | :-: | -
 | any non 13.56&nbsp;MHz tag | | NO | NO | NO | 
 | Mifare Ultralight | ISO 14443 A 106&nbsp;kbit/s | yes | yes | yes |
+| Mifare Ultralight EV1 | ISO 14443 A 106&nbsp;kbit/s | yes | yes | yes |
 | Mifare Classic 1K/4K 4B/7B | ISO 14443 A 106&nbsp;kbit/s | yes | yes | yes |
 | Mifare DESFire | ISO 14443 A with higher data rates | low bit rate yes, possibly also higher bit rates | only low bit rate | work on progress | 
 | Mifare DESFire EV1 | ISO 14443 A with higher data rates | low bit rate yes, possibly also higher bit rates | only low bit rate | no | backward compatible
