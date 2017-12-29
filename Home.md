@@ -49,6 +49,7 @@ Videos
 * [Collection of new (2016) KAOS Videos about the latest ChameleonMini Revision G](http://www.dailymotion.com/ChameleonMini)
 * [Talk of Timo on ACM CCS with ChameleonMini RevG, starting after minute 33](https://www.youtube.com/watch?v=GNCFUQfK1yI)
 * [Authenticating at e-mobility stations in Germany](https://twitter.com/OCCloud/status/906914234264702976)
+* [34C3 talk about German e-mobility stations](https://media.ccc.de/v/34c3-9092-ladeinfrastruktur_fur_elektroautos_ausbau_statt_sicherheit#video&t=750) - [Heise article about the talk](https://www.heise.de/newsticker/meldung/34C3-Riesige-Sicherheitsluecken-bei-Stromtankstellen-3928264.html)
 
 
 Papers
