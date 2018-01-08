@@ -3,3 +3,4 @@ We appreciate every contribution made by all the people around the globe, who wa
 * https://github.com/AndreasBujok/MyFareMonitor - thanks to [AndreasBujok](https://github.com/AndreasBujok)!
 * http://bronken.de/chameleonminigui/ - thanks to [bronken](https://github.com/bronken)!
 * [RevE rebooted](https://github.com/iceman1001/ChameleonMini-rebooted), see also http://www.proxmark.org/forum/viewtopic.php?pid=30365#p30365 - thanks to [iceman](https://github.com/iceman1001)
+* [ChameleonMiniLiveDebugger](https://github.com/maxieds/ChameleonMiniLiveDebugger), an Android app for the Chameleon - thanks to maxieds!
