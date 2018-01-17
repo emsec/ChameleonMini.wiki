@@ -1,1 +1,1 @@
-See https://rawgit.com/emsec/ChameleonMini/master/Doc/Doxygen/html/Page_GettingStarted.html
+See https://rawgit.com/emsec/ChameleonMini/master/Doc/Doxygen/html/_page__getting_started.html
