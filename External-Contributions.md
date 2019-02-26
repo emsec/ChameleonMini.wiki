@@ -7,5 +7,5 @@ We appreciate every contribution made by all the people around the globe, who wa
 * [Command Line Handbook](https://github.com/AndreasBujok/ChameleonMini/blob/master/README.md) - thanks to [AndreasBujok](https://github.com/AndreasBujok)!
 * [Chameleon GUI by iceman](https://github.com/iceman1001/ChameleonMini-rebootedGUI) - thanks to [iceman](https://github.com/iceman1001)!
 * [Chameleon GUI by WolfgangMau](https://github.com/WolfgangMau/chamgo-qt) - thanks to [WolfgangMau](https://github.com/WolfgangMau)!
-* [Chameleon GUI by gtpy](https://github.com/gtpy/ChameleonMini-RevG-GUI) - thanks to [gtpy](https://github.com/gtpy)!
+* [Chameleon GUI by gtpy](https://gitlab.com/Gtpy/ChameleonMini-RevG_GUI) - thanks to [gtpy](https://github.com/gtpy)!
 * [3D printable case for the Chameleon](https://www.thingiverse.com/thing:3054684) - thanks to Sander van der Wel
