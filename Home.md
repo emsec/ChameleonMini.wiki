@@ -1,6 +1,6 @@
 Welcome to the ![](https://raw.github.com/wiki/emsec/ChameleonMini/Images/Chameleon-Logo.png) Project
 ===
-The Chameleon Project has been started by the [*Chair for Embedded Security*](http://www.emsec.rub.de/chair/home/) at the Ruhr University in Bochum, Germany. More than 1700 backers on kickstarter made it possible for [KAOS](http://www.kasper-oswald.de) to develop the improved Revision G of the ChameleonMini. The whole project is published under an open-source license to let everyone benefit from the work that has been done so far.
+The Chameleon Project has been started by the [*Chair for Embedded Security*](http://www.emsec.rub.de/chair/home/) at the Ruhr University in Bochum, Germany. More than 1700 backers on [kickstarter](https://www.kickstarter.com/projects/1980078555/chameleonmini-a-versatile-nfc-card-emulator-and-mo?lang=de) made it possible for [KAOS](http://www.kasper-oswald.de) to develop the improved Revision G of the ChameleonMini. The whole project is published under an open-source license to let everyone benefit from the work that has been done so far.
 
 For ordering a ChameleonMini directly from its creators, please use our [webshop](https://shop.kasper.it/).
 
@@ -50,6 +50,7 @@ Videos
 * [Talk of Timo on ACM CCS with ChameleonMini RevG, starting after minute 33](https://www.youtube.com/watch?v=GNCFUQfK1yI)
 * [Authenticating at e-mobility stations in Germany](https://twitter.com/OCCloud/status/906914234264702976)
 * [34C3 talk about German e-mobility stations](https://media.ccc.de/v/34c3-9092-ladeinfrastruktur_fur_elektroautos_ausbau_statt_sicherheit#video&t=750)
+* [36C3 talk about hacking an NFC toy](https://media.ccc.de/v/36c3-108-hacking-an-nfc-toy-with-the-chameleonmini)
 
 
 Papers
@@ -67,6 +68,7 @@ Related Links
 * [ATMEL Bits & Pieces from the Embedded Design World News, Insights & Tips](http://atmelcorporation.wordpress.com/2013/12/31/emulating-contactless-smart-cards-with-the-atxmega192a3/)
 * [Heise article about the 34C3 talk about German e-mobility stations](https://heise.de/-3928264)
 * MiniChameleon in the [German Press](http://www.abendblatt.de/ratgeber/wissen/article2189638/Forscher-entdecken-Mini-Chamaeleon-und-sorgen-sich-bereits.html) :)
+* [ChameleonMini Workshop at 36C3](https://events.ccc.de/congress/2019/wiki/index.php/Session:ChameleonMini_Workshop)
 
 
 ![ChameleonMini](https://raw.github.com/wiki/emsec/ChameleonMini/Images/Chameleonmini_Lizzard.png)
