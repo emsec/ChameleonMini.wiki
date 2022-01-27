@@ -9,3 +9,4 @@ We appreciate every contribution made by all the people around the globe, who wa
 * [Chameleon GUI by WolfgangMau](https://github.com/WolfgangMau/chamgo-qt) - thanks to [WolfgangMau](https://github.com/WolfgangMau)!
 * [Chameleon GUI by gtpy](https://gitlab.com/Gtpy/ChameleonMini-RevG_GUI) - thanks to [gtpy](https://github.com/gtpy)!
 * [3D printable case for the Chameleon](https://www.thingiverse.com/thing:3054684) - thanks to Sander van der Wel
+* [3D printable case for the Chameleon](https://www.thingiverse.com/thing:5188311) - thanks to [WolfgangMau](https://github.com/WolfgangMau)!
