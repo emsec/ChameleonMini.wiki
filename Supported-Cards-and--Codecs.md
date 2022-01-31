@@ -22,7 +22,8 @@ This page shows which codecs / cards are supported by the Chameleon hardware and
 | - | :-: | :-: | :-: | -
 | any non 13.56&nbsp;MHz codec | NO | NO | NO | 
 | ISO 14443 A 106&nbsp;kbit/s | PCD->PICC direction yes, possibly other direction also | currently only PCD->PICC direction | yes |
-| ISO 14443 A higher datarates | possibly | no | basically the same like for lower data rates | 
+| ISO 14443 A higher datarates | possibly | no | basically the same like for lower data rates |
+| ISO 15693 | yes | VCD->VICC yes, VICC->VCD only single subcarrier | not yet | [configurable threshold in work](https://github.com/emsec/ChameleonMini/issues/312) | 
 
 # Reader
 | Card | used codec | codec support (hardware) | codec support (software) | application layer support | notes
