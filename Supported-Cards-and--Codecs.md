@@ -32,3 +32,18 @@ This page shows which codecs / cards are supported by the Chameleon hardware and
 | Mifare Ultralight | ISO 14443 A 106&nbsp;kbit/s | yes | yes | yes | command `dump_mfu`
 | Mifare Classic 1K/4K 4B/7B | ISO 14443 A 106&nbsp;kbit/s | yes | yes | no | no command for reading a MF classic card implemented yet, cryptographic functions already implemented
 | Mifare DESFire | ISO 14443 A with higher data rates | low bit rate yes, possibly also higher bit rates | only low bit rate | no | no command for reading implemented yet, cryptographic functions work on progress
+
+Notes for MIFARE DESFire emulation
+--------------------------
+There is some limited DESFire support. Please see the DESFire-specific readme [here](https://github.com/emsec/ChameleonMini/blob/master/Doc/DESFireSupportReadme.md). As of 1st of May 2023, the following has been tested:
+* UID emulation and change
+* Authentication using all available ciphers
+* App creation, key creation/change when the app uses AES
+* AES encrypted file operations (max file len 32 bytes)
+* CMAC calculation and IV updates for most operations (AES only!)
+
+If some functionality is not listed above, it does not mean that it will not work. It just wasn't tested. We focused on AES support first. Other algorithms may be available later. Most of the DESFire code was submitted in a PR (see the Readme). Any EV2/EV3 specific functionality is NOT available.
+
+Experimental support for Gallagher
+--------------------------
+There's some support for pentesting Gallagher systems that use AES-encrypted cards (and AES only!). Please see the Gallagher-specific Readme [here](https://github.com/emsec/ChameleonMini/blob/master/Doc/DESFireGallagherReadme.md). This is available as of the 1st of May 2023 and may be (re)moved at any time as space on the device is in short supply.
